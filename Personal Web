@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maul's Personal Website</title>
+  <style>
+    /* General reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f7fb;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #E3AE79;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #F97F05;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #FDA349, #978574);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    /* Blog Section */
+    .section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .section-title span {
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: #AE8459;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 0 10%;
+      margin-bottom: 40px;
+    }
+
+    /* Card */
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .card-body p {
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Maul's Personal Website</h2>
+    <p>Selamat datang di website personal saya</p>
+  </section>
+
+  <!-- Blog Coding Section -->
+  <section>
+    <h2 class="section-title">Blog <span></span></h2>
+    <div class="blog-container">
+      
+      <a href="index.html" class="card">
+        <img src="Maul.jpeg" alt="Tentang Saya" class="card-img">
+        <div class="card-body">
+          <h3>Tentang Saya</h3>
+          <p>Kenali saya lebih dekat.</p>
+        </div>
+      </a>
+
+      <a href="jadwal.html" class="card">
+        <img src="jadwal.jpg" alt="Jadwal Pelajaran" class="card-img">
+        <div class="card-body">
+          <h3>Jadwal Pelajaran</h3>
+          <p>Lihat jadwal belajar saya di sekolah.</p>
+        </div>
+      </a>
+
+      <a href="lirik.html" class="card">
+        <img src="lirik.png" alt="Syair Lagu" class="card-img">
+        <div class="card-body">
+          <h3>Syair Lagu</h3>
+          <p>Beberapa lirik lagu favorit saya.</p>
+        </div>
+      </a>
+
+      <a href="luas.html" class="card">
+        <img src="luas.JPEG" alt="Hitung Luas Persegi" class="card-img">
+        <div class="card-body">
+          <h3>Hitung Luas Persegi</h3>
+          <p>Alat untuk menghitung luas persegi panjang.</p>
+        </div>
+      </a>
+
+      <a href="luas2.html" class="card">
+        <img src="Volume.jpg" alt="Hitung Volume Kotak" class="card-img">
+        <div class="card-body">
+          <h3>Hitung Volume Kotak</h3>
+          <p>Alat untuk menghitung volume balok.</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+</body>
+</html>
